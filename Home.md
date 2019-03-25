@@ -32,7 +32,7 @@ You can download MP³ from our GIT repository. Then just add the downloaded file
 
 
 # Other
-[Brouillon Module Coreg](Brouillon module coreg)
+[Brouillon Module Coreg](Brouillon_module_coreg)
 
 [Fonctions à développer](futur_features)
 
