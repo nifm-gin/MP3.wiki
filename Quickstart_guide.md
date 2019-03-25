@@ -19,4 +19,4 @@ Each of your studys stored in this folder are now listed. You can explore them, 
 ![Explore_MRIManager](uploads/961881a520d70747c167378d28fa4129/Explore_MRIManager.png)
 
 Select one or several studies, or sequences, then right click on them and select `Add to basket`.
-When all the data you want to import is added to the basket, click on the `Basket` tab and click on the button `Export in MIA` (PAS COOL).
+When all the data you want to import is added to the basket, click on the `Basket` tab and click on the button `Export in MIP3`.
