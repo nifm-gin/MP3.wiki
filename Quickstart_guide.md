@@ -4,7 +4,7 @@ Here is a short page aimed to present the main functionalities of MP³.
 
 After have added the MP³ folder and its subfolders to your Matlab path, you can launch the software by typing `MP3` in the Matlab Command Window. A graphical interface like the one above appears on your screen.
 
-![Launching_MP3](tools/Pictures/Launching_MP3.png)
+![Launching_MP3](/tools/Pictures/Launching_MP3.png)
 
 
 This window is the Viewer. It's the main window of MP3. There, you will be able to visualize all of your data, to draw Regions Of Interest (ROIs), to manage your database or to display statistics. But first, let's import you data in order to create your database.
