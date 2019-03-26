@@ -18,4 +18,4 @@ Each of your studys stored in this folder are now listed. You can explore them, 
 [[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Explore_MRIManager.png]]
 
 Select one or several studies, or sequences, then right click on them and select `Add to basket`.
-When all the data you want to import is added to the basket, click on the `Basket` tab and click on the button `Export in MIP3`.
+When all the data you want to import is added to the basket, click on the `Basket` tab and click on the button `Export in MP3`.
