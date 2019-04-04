@@ -12,7 +12,7 @@ In the `File` menu, select `Load Data`. You have to select a folder to store you
 
 [[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Launching_MRIManager.png]]
 
-The converter's function is to convert your data in Nifti + Json. The Nifti file contains the images and the Json file stores the metadata related to the images. Click on the format of your data (Brucker, DICOM, Philips or Nifti) and select the folder where your data is currently stored.
+The converter's function is to convert your data in Nifti + Json. The Nifti file contains the images and the Json file stores the metadata related to the images. Click on the format of your data (Bruker, DICOM, Philips or Nifti) and select the folder where your data is currently stored.
 Each of your studys stored in this folder are now listed. You can explore them, and briefly visualize each sequence and the metadata related.
 
 [[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Explore_MRIManager.png]]
