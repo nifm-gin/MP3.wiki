@@ -40,7 +40,3 @@ In order to push your modifications to the community, please contact benjamin.le
 
 # Other
 [Brouillon Module Coreg](Brouillon_module_coreg)
-
-[Fonctions à développer](futur_features)
-
-[Dev: nouveau module](dev_new_module)
