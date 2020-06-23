@@ -32,6 +32,10 @@ One can change the view from axial (default) to Saggital or Coronal by clicking 
 ## Colormap
 One can modify the displayed colormap by selecting another mode on the menu under the `Load` button.
 
+## Image contrast
+One can modify the contrast of the displayed images by right clicking on the image and moving (without release the click !) the mouse cursor.
+When displaying several images, one can apply the same contrast to all the images by clicking and moving on the scroll wheel instead of the right click. 
+
 ## PRM mode
 The Parametric Response Map (PRM) mode is useful to study longitudinal data, ie when a scan exists for at least 2 timepoints of a patient.
 Click on the `PRM` button above the images to enable it. Then one can load a scan that exists in at least 2 timepoints of the selected patient. Two images are then displayed, and a scrollbar under the image on the left allows to navigate through the timepoints. It is then allowed to display images of 2 different timepoints next to each other.
