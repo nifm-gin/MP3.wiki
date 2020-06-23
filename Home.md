@@ -20,10 +20,6 @@ You can download MP³ from our GIT repository. Then just add the downloaded file
 In order to push your modifications to the community, please contact benjamin.lemasson@univ-grenoble-alpes.fr to get the developer status. Please create on your own branch from the dev one and then ask to merge it in the dev branch.
 
 
-### Quickstart guide
-*  [If you cannot wait !](Quickstart_guide)
-
-
 ### User Guide: How to...
 
 *  [Import my data?](User_guide_import_data)
