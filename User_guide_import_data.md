@@ -29,6 +29,10 @@ A popup will be displayed at the end of the conversion and for each imported ses
 [[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Set_SubjectName_TPName.png]]
 
 After that, the importation is terminated and your MP3 project (containing its database and the imported data) is saved !
+One can immediatly work with it since the project is already opened.
+To open an existing project, click on the `File` menu, select `Open a project`, and select the folder containing your project, as defined as the importation.
+
+[[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Open_Project.png]]
 
 
 For more information about the converter, please refer to its website: https://populse.github.io/mri_conv
