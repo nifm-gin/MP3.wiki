@@ -1,6 +1,24 @@
 # How to visualize my data ?
 
+## Display scans
+
 This page shows example data available at: https://github.com/nifm-gin/Data_Test_MP3
+
+First, one needs to open a project. In the `File` menu, click on `Open a project` and select the folder containing your project, as defined at the importation (link).
+
+
+[[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Viewer_project_opened.png]]
+
+Once it is done, one can display an image by selecting its sequence name and clicking on the `Load` button. In the common case of 3D images, one can navigate through the slices thanks to the scroll wheel or the scrollbar under the image. For 4D and 5D images, 2 scrollbar (only available when needed) allows to navigate through those dimensions.
 
 [[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Anat_slices.gif]]
 
+One can display up to 4 images together by selecting 4 sequence names before clicking on `Load`. Overfly images with the mouse cursor displays the value of the voxel overflown in each image.
+
+[[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Viewer_4_images.png]]
+
+
+
+## Display ROIs
+
+Click on `Scans` above the Sequence list displays the list containing the available ROIs. When at least an image is loaded, one can display on it up to 4 ROIs by selecting them and clicking on `Load`. A colored line contours the voxels contained in the ROI. In addition, statistics such as mean and standard deviation in the ROI are displayed near the images.
