@@ -6,7 +6,7 @@ After have added the MP³ folder and its subfolders to your Matlab path, you can
 
 This window is the Viewer. It's the main window of MP3. There, you will be able to visualize all of your data, to draw Regions Of Interest (ROIs), to manage your database or to display statistics. But first, let's import you data in order to create your database.
 
-In the `File` menu, select 'Import data' and `Import Raw Data`. You have to select a folder to store your data. It is recommended to create a new folder with the name of your project and to select it. This will launch the Converter window:
+In the `File` menu, select `Import data` and `Import Raw Data`. You have to select a folder to store your data. It is recommended to create a new folder with the name of your project and to select it. This will launch the Converter window:
 
 [[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Launching_MRIManager.png]]
 
