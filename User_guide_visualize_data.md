@@ -25,3 +25,12 @@ Click on `Scans` above the Sequence list displays the list containing the availa
 
 
 [[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Viewer_ROI.png]]
+
+## View modes
+One can change the view from axial (default) to Saggital or Coronal by clicking on the related buttons above the images.
+
+## Colormap
+One can modify the displayed colormap by selecting another mode on the menu under the `Load` button.
+
+## PRM mode
+The Parametric Response Map (PRM) mode is useful to study longitudinal data.
