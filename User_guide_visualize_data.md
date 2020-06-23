@@ -22,3 +22,6 @@ One can display up to 4 images together by selecting 4 sequence names before cli
 ## Display ROIs
 
 Click on `Scans` above the Sequence list displays the list containing the available ROIs. When at least an image is loaded, one can display on it up to 4 ROIs by selecting them and clicking on `Load`. A colored line contours the voxels contained in the ROI. In addition, statistics such as mean and standard deviation in the ROI are displayed near the images.
+
+
+[[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Viewer_ROI.png]]
