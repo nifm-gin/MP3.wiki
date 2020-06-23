@@ -11,14 +11,14 @@ Select a patient name displays its timepoints, and select a timepoint displays t
 Those tags (Patient, Timepoint, sequence names) can be modified by right clicking on the value to modify.
 
 ## Other functionalities
-* Copy a scan:
+### Copy a scan
 Right click on its name and select `clone` if the resulting scan must belong to the same couple Patient/Timepoint, or select `copy to other session` if the scan has to belong to another session.
-* Remove a tag:
+### Remove a tag
 Remove a tag implies delete all its related files. Right click on a patient name removes all data of this patient. On a time point and it removes all data from this timepoint (belonging to the already selected patient). On a scan name and the scan will be removed.
-* Display the ROI files
+### Display the ROI files
 Click on the `Scans` button above the sequence name list and the former list is replaced by the list of all ROIs available for this Patient/Timepoint.
 
 [[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/ROI_list.png]]
 
-* Import ROI:
+### Import ROI
 One can import a ROI by right clicking on a scan and select `Import ROI`. The Patient and Timepoint names are set according to the ones of the selected scan.
