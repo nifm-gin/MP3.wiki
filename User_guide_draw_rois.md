@@ -18,10 +18,14 @@ To draw a ROI on several slices, draw the first slice and repeat the operation (
 ## Semi-automatic ROI
 Thanks to an algorithm based on active contour (Wang, Li, Lei He, Arabinda Mishra, et Chunming Li. « Active Contours Driven by Local Gaussian Distribution Fitting Energy ». Signal Processing, Special Section: Visual Information Analysis for Security, 89, nᵒ 12 (1st december 2009): 2435‑47. https://doi.org/10.1016/j.sigpro.2009.03.014.), one can draw semi-automatic ROIs.
 
-When an image is displayed, click on the `ROI_dyn` button. Then define an ellipsis on the region you want to contour. 
+When an image is displayed, click on the `ROI_dyn` button. Then define an ellipsis on the region you want to contour.
+
 [[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/ROI_dyn_ellipsis.png]]
+
 Release the mouse and observe the iterations of the algorithm contour the semi-automatic ROI.
+
 [[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/ROI_dyn.png]]
+
 Be careful, this algorithm works well to locate high contrast contours. Set different ellipsis as initialization can lead to better results.
 
 To draw a ROI on several slices, draw the first slice and repeat the operation (ROI_dyn button / select name / draw ellipsis / observe) for each slice mindful of select the same ROI name for each slice.
