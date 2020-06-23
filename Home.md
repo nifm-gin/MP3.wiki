@@ -32,6 +32,8 @@ In order to push your modifications to the community, please contact benjamin.le
 
 *  [Visualize my data?](User_guide_visualize_data)
 
+* [Draw ROIs?](User_guide_draw_rois)
+
 *  [Create a pipeline and execute it?](User_guide_create_execute_pipeline)
 
 *  [Create a new module?](User_guide_create_module)
