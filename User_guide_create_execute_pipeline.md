@@ -13,3 +13,10 @@ Procedure to create a pipeline (a sequence of modules):
 * 3/ Parameter the module
 * 4/ Add the module to the pipeline
 * 5/ Repeat the steps 2 --> 4 if needed
+
+
+## Select the data
+## Select a module
+## Parameter the module
+## Add the module to the pipeline
+## Repeat
