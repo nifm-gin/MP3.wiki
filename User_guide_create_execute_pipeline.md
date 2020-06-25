@@ -16,7 +16,23 @@ Procedure to create a pipeline (a sequence of modules):
 
 
 ## Select the data
+
+The database on the top left corner. Each scan has a color depending on its nature.
+* Blue : Raw scans, resulting from an importation
+* Pink : ROIs
+* Green : Derived scans, resulting from a MP3 pipeline execution.
+* Yellow : Virtual scans, that don't exist yet but that will be created after the execution of the current pipeline.
+
+The listing menus on the left allows to filter the database. For instance, select 'Patient' above the button add displays all the different Patients of the database. Selecting one or more of these values and click on 'Add' filters the database by displaying only the scans belonging to the patient(s) selected. Once the data on which apply the pipeline is correctly filtered, one can select a module.
+
 ## Select a module
+
+Click on the listbox under the database to open the list of all available modules. They are sorted by categories depending on their behavior.
+Click on a module name will fill up the tables below with its description and parameters.
+
 ## Parameter the module
+
+
+
 ## Add the module to the pipeline
 ## Repeat
