@@ -31,6 +31,8 @@ Click on the listbox under the database to open the list of all available module
 Click on a module name will fill up the tables below with its description and parameters.
 
 ## Parameter the module
+Click on each line displays on the bottom the values available to fill the parameters.
+It can be scalar, character, or an input depending on the database selected before.
 
 
 
