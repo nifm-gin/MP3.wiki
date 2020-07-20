@@ -1,13 +1,20 @@
-# **MP³** : **M**edical software for **P**rocessing multi-**P**arametric images **P**ipelines
+# MP3
+Medical software for Processing multi-Parametric images Pipelines
 
-**MP³** is an open source software aimed to support medical researchers all along their studies. Indeed, MP³ offers a graphical interface to convert, visualize, compute and analyze medical images. It allows to use well known processes or to develop yours and to apply them in complex pipelines. All the post processing you used to apply on each subset of your data can now be stored, reproduced and parallelized. Although it was initially developed  for MRI data, this software can be used for all medical images that matches one of the required formats. It has for example been used on scanner data. MP³ has been developed at the Grenoble Institute of Neurosciences, in France.
+**MP³** is an open source software aimed to support preclinical and clinical researchers for image processing studies. This Matlab toolbox offers a graphical interface that helps to process medical images. Here are the most important tools included in MP³ :
+- Import medical images (e.g. DICOM, NIFTI, Bruker, …) and convert them to nifti/json format
+- Visualize images (2D to 5D data)
+- Process (e.g. registration, model fit, filters, …)
+- Analyze (e.g. ROIs, scatterplots, …) medical images. 
+
+Standard processes from SPM or FSL can be called as well as custom fonctions. Complex postprocessing pipelines can be created and applied to mutiparametric (e.g. MRI T1w + MRI T2w,…), multidimensional (e.g. spatial +temporal+echoes,…) or multimodal (e.g. MRI +CT, …) data. Once defined in a single patient, these processes can be stored and applied to a larger database using parallel architectures. MP³ was initially created in the Grenoble Institute of Neurosciences (France) to process multiparametric MRI protocols (anatomy+relaxometry+perfusion) in cohorts of +500 animals.
 
 SUMMARY Poster ([ENGLISH](https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Poster_SFRMBM_Brossard_MP3_English.pdf)) ([FRENCH](https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Poster_SFRMBM_Brossard_MP3.pdf)): poster presented at the 4th Congress of the SFRMBM (Strasbourg).
 
 ### Requirements
 In order to fully enjoy MP³, you have to meet the following requirements:
 * Matlab 2017b or higher
-* Toolboxes
+* Toolboxes (Mandatory : Image Processing Toolbox -- Recommended : Statistics and Machine Learning Toolbox ; Parallel Computing Toolbox)
 * Java 8 or higher
 * Data to process in Bruker / DICOM / Philips / Nifti format
 
@@ -20,23 +27,33 @@ You can download MP³ from our GIT repository. Then just add the downloaded file
 In order to push your modifications to the community, please contact benjamin.lemasson@univ-grenoble-alpes.fr to get the developer status. Please create on your own branch from the dev one and then ask to merge it in the dev branch.
 
 
+### Quickstart guide
+*  [If you cannot wait !](https://github.com/nifm-gin/MP3/wiki/Quickstart_guide)
+
+
 ### User Guide: How to...
 
-*  [Import my data?](User_guide_import_data)
+*  [Import my data?](https://github.com/nifm-gin/MP3/wiki/User_guide_import_data)
 
-*  [Manage my database?](User_guide_manage_database)
+*  [Manage my database?](https://github.com/nifm-gin/MP3/wiki/User_guide_manage_database)
 
-*  [Visualize my data?](User_guide_visualize_data)
+*  [Visualize my data?](https://github.com/nifm-gin/MP3/wiki/User_guide_visualize_data)
 
-*  [Draw ROIs?](User_guide_draw_rois)
+*  [Create a pipeline and execute it?](https://github.com/nifm-gin/MP3/wiki/User_guide_create_execute_pipeline)
 
-*  [Create a pipeline and execute it?](User_guide_create_execute_pipeline)
+*  [Create a new module?](https://github.com/nifm-gin/MP3/wiki/User_guide_create_module)
 
-*  [Create a new module?](User_guide_create_module)
-
-*  [Download a module?](User_guide_download_modules)
+*  [Download modules?](https://github.com/nifm-gin/MP3/wiki/User_guide_download_modules)
 
 
+### Data test
+The documentation found in the wiki page is based on this dataset : https://github.com/nifm-gin/Data_Test_MP3 (MP3 project)
+
+The documentation on video is based on a dataset downloadable her : https://drive.google.com/drive/folders/1xWsNJf3e4auL_WWknvvGbk0UqjcfAY7A?usp=sharing (Raw MRI data)
+
+### Modules repository
+We provide some modules available at https://github.com/nifm-gin/MP3_Modules_Repository
 
 # Other
-[Brouillon Module Coreg](Brouillon_module_coreg)
+[Brouillon Module Coreg](https://github.com/nifm-gin/MP3/wiki/Brouillon_module_coreg)
+
