@@ -53,4 +53,4 @@ One can also load a pipeline thanks to the `Load` button.
 ## Execute
 There are 2 ways to execute a MP3 pipeline.
 * In a `Single Loop` (ie in a basic 'for' loop) : Simplest way to execute a pipeline. All jobs are executed successively. Useful for small pipelines, or for development issues.
-* Using a pipeline execution system called PSOM (The Pipeline System for Octave and Matlab, Bellec P., Frontiers in neuroinformatics, 2012) that will wisely distribute the jobs of a pipeline upon several cores.
+* Using a pipeline execution system called PSOM (The Pipeline System for Octave and Matlab, Bellec P., Frontiers in neuroinformatics, 2012) that wisely distributes the jobs of a pipeline upon several cores.
