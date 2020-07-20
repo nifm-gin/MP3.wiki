@@ -15,7 +15,7 @@ Procedure to create a pipeline (a sequence of modules):
 * 5/ Repeat the steps 2 --> 4 if needed
 
 
-## Select the data
+## 1: Select the data
 
 The database on the top left corner. Each scan has a color depending on its nature.
 * Blue : Raw scans, resulting from an importation
@@ -25,17 +25,17 @@ The database on the top left corner. Each scan has a color depending on its natu
 
 The listing menus on the left allows to filter the database. For instance, select 'Patient' above the button add displays all the different Patients of the database. Selecting one or more of these values and click on 'Add' filters the database by displaying only the scans belonging to the patient(s) selected. Once the data on which apply the pipeline is correctly filtered, one can select a module.
 
-## Select a module
+## 2: Select a module
 
 Click on the listbox under the database to open the list of all available modules. They are sorted by categories depending on their behavior.
 Click on a module name will fill up the tables below with its description and parameters.
 
-## Parameter the module
+## 3: Parameter the module
 Click on each line displays on the bottom the values available to fill the parameters.
 It can be scalar, character, or an input depending on the database selected before (scan, ROI,...).
 
 
-## Add the module to the pipeline
+## 4: Add the module to the pipeline
 Click on the push button `Add module to a pipeline`.
 The name of the module appears under the push button. This list contains all the modules of the current pipeline.
 On the right, the `Jobs Explorator` lists all the jobs belonging to a module.
@@ -43,7 +43,7 @@ A job is an instance of a module. For example, if I design a module Smooth on an
 
 After adding a module to a pipeline, yellow lines appear on the database. Those lines represent the output files of the jobs of the pipeline. One call them 'virtual' because they don't exist yet, but as the output of unexecuted jobs, they can be set as inputs for others modules of the pipeline.
 
-## Repeat
+## 5: Repeat
 One can repeat the operation and add another module to the current pipeline.
 
 ## Save / Load
@@ -51,3 +51,6 @@ After a pipeline is designed, one can save it by clicking on `Save`. The pipelin
 One can also load a pipeline thanks to the `Load` button.
 
 ## Execute
+There are 2 ways to execute a MP3 pipeline.
+* In a `Single Loop` (ie in a basic 'for' loop) : Simplest way to execute a pipeline. All jobs are executed successively. Useful for small pipelines, or for development issues.
+* Using a pipeline execution system called PSOM (The Pipeline System for Octave and Matlab, Bellec P., Frontiers in neuroinformatics, 2012) that will wisely distribute the jobs of a pipeline upon several cores.
