@@ -34,7 +34,7 @@ In order to push your modifications to the community, please contact benjamin.le
 
 *  [Create a new module?](User_guide_create_module)
 
-*  [Download a module?](User_guide_download_module)
+*  [Download a module?](User_guide_download_modules)
 
 
 
