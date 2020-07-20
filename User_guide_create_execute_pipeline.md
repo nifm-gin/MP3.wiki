@@ -36,5 +36,10 @@ It can be scalar, character, or an input depending on the database selected befo
 
 
 ## Add the module to the pipeline
-Click on the push button `Add to pipeline`
+Click on the push button `Add module to a pipeline`.
+The name of the module appears under the push button. This list contains all the modules of the current pipeline.
+On the right, the `Jobs Explorator` lists all the jobs belonging to a module.
+A job is an instance of a module. For example, if I design a module Smooth on an image called Image_to_smooth and if there are 3 scans Image_to_smooth in my database, the application of this module on my database creates 3 jobs. The others lists of the Jobs Explorator displays the different parameters of each job.
+
 ## Repeat
+One can repeat the operation and add another module to the current pipeline.
