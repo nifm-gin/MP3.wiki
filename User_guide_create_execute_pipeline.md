@@ -32,9 +32,9 @@ Click on a module name will fill up the tables below with its description and pa
 
 ## Parameter the module
 Click on each line displays on the bottom the values available to fill the parameters.
-It can be scalar, character, or an input depending on the database selected before.
-
+It can be scalar, character, or an input depending on the database selected before (scan, ROI,...).
 
 
 ## Add the module to the pipeline
+Click on the push button `Add to pipeline`
 ## Repeat
