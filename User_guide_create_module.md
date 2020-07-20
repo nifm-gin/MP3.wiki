@@ -28,3 +28,22 @@ with
 * E: Degrees of freedom let to the user (Only for input specific to the database). If the parameter type is not en input specific to the database, set this as empty ('').
 * F: If the input is mandatory or not (Only for input specific to the database). If empty, the input is considered as optional.
 * G: A description of the parameter that will be displayed on the bottom right corner of the pipeline manager.
+
+
+## Generation of output files names
+In MP3 the output files names are generated before any job execution. The next paragraph of the template file is dedicated to this name generation.
+The existing paragraph creates an output thanks to the name of the input file. If the behavior of the wanted module is more complex (One input --> several outputs, several inputs --> one output, several inputs --> several outputs), one need to adapt it (one clever way would surely be to copy paste this paragraph from a module that has the wanted behavior ....)
+
+## Core of the module
+Then code the core of the module, the operation that create output file(s) from input file(s).
+
+
+## Don't forget to:
+* Name the output files as defined at the beginning of the module.
+* Create an associated json file for each output of type `Scan`.
+* Apply the function `KeepModuleHistory` to benefit of the history management.
+* Benefit from the already written modules by copying/pasting lines from same behavior modules.
+* Comment your code (We do not always meet this points ... sorry!).
+* Place your resulting .m file in the module repository folder of the MP3 source code.
+* Name your resulting .m file with 'Module_', or it will not be recognized by the pipeline manager.
+
