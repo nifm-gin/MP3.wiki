@@ -41,5 +41,13 @@ The name of the module appears under the push button. This list contains all the
 On the right, the `Jobs Explorator` lists all the jobs belonging to a module.
 A job is an instance of a module. For example, if I design a module Smooth on an image called Image_to_smooth and if there are 3 scans Image_to_smooth in my database, the application of this module on my database creates 3 jobs. The others lists of the Jobs Explorator displays the different parameters of each job.
 
+After adding a module to a pipeline, yellow lines appear on the database. Those lines represent the output files of the jobs of the pipeline. One call them 'virtual' because they don't exist yet, but as the output of unexecuted jobs, they can be set as inputs for others modules of the pipeline.
+
 ## Repeat
 One can repeat the operation and add another module to the current pipeline.
+
+## Save / Load
+After a pipeline is designed, one can save it by clicking on `Save`. The pipeline is saved as a .mat file.
+One can also load a pipeline thanks to the `Load` button.
+
+## Execute
