@@ -30,6 +30,9 @@ The listing menus on the left allows to filter the database. For instance, selec
 Click on the listbox under the database to open the list of all available modules. They are sorted by categories depending on their behavior.
 Click on a module name will fill up the tables below with its description and parameters.
 
+Some modules are furnished with the MP3 source code, others are available on https://github.com/nifm-gin/MP3_User_Modules_Repository.
+To create a new module, see [Create a new module](https://github.com/nifm-gin/MP3/wiki/User_guide_create_module)
+
 ## 3: Parameter the module
 Click on each line displays on the bottom the values available to fill the parameters.
 It can be scalar, character, or an input depending on the database selected before (scan, ROI,...).
