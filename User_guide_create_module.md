@@ -22,7 +22,7 @@ Those line allow the user to modify a parameter.
 To allow the user to modify another parameter, just add a new line to the cell array, with the convention : `user_parameter(:,index)   = {A,B,C,D,E,F,G};`
 with
 * A: the name displayed in the MP3 window (that appears after selecting a module)
-* B: The type of the parameter: Text/char/cell/numeric or an input specific to the database: 1Scan/XScan/1ROI/XROI/1ScanOr1ROI/XScanOrXROI/1Cluster/XCluster/1Scan1TPXTP (details of all those types in the template file)
+* B: The type of the parameter: Text/char/cell/numeric or an input specific to the database: 1Scan/XScan/1ROI/XROI/1ScanOr1ROI/XScanOrXROI/1Cluster/XCluster/1Scan1TPXTP/1ROI1TPXTP (details of all those types in the template file)
 * C: The parameter default values (Only for cell-type parameters). If the parameter is not a cell, set this as empty ('').
 * D: The name of the parameter (Exactly the same as defined in the first paragraph!)
 * E: Degrees of freedom let to the user (Only for input specific to the database). If the parameter type is not en input specific to the database, set this as empty ('').
