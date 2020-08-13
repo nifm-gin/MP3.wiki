@@ -1,6 +1,8 @@
 # How to manage my database ?
 
-This page shows example data available at: https://github.com/nifm-gin/Data_Test_MP3
+Check out our video tutorial here : https://youtu.be/ebofxMSquFs
+
+This page use data available at: https://github.com/nifm-gin/Data_Test_MP3
 
 Once a project opened, its database is partially summarized on the database manager. Inspired from the BIDS convention (https://bids.neuroimaging.io/) One can navigate through patients, timepoints, and sequence names of each file of the database.
 
