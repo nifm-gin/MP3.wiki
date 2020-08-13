@@ -1,6 +1,8 @@
 # How to create a pipeline and execute it ?
 
-This page shows example data available at: https://github.com/nifm-gin/Data_Test_MP3
+Check out our video tutorial here : https://youtu.be/QOULzRsrzzg
+
+This page use data available at: https://github.com/nifm-gin/Data_Test_MP3
 
 We provide a Graphical User Interface (GUI) dedicated to creation, management and execution of pipelines.
 This GUI can be launched with the `Pipeline Manager` push button, on the top right of the viewer.
