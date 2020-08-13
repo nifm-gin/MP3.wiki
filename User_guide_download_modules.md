@@ -1,5 +1,7 @@
 # How to download new modules?
 
+Check out our video tutorial here : https://youtu.be/Kpru7n_1TNQ
+
 To download a MP3 module, just go on the git repository containing all available modules : https://github.com/nifm-gin/MP3_User_Modules_Repository
 
 Then, select the wanted module and download the related file (click on `Raw` to open the raw file and save it thanks to `File` --> `Save as`)
