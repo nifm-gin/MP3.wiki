@@ -2,6 +2,8 @@
 
 ## Display scans
 
+Check out our video tutorial here : https://youtu.be/X26RV7VmXTA
+
 This page shows example data available at: https://github.com/nifm-gin/Data_Test_MP3
 
 First, one needs to open a project. In the `File` menu, click on `Open a project` and select the folder containing your project, as defined at the importation (link).
