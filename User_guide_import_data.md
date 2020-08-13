@@ -1,5 +1,7 @@
 # How to import my data ?
 
+Check out our video tutorial here : https://www.youtube.com/watch?v=ebofxMSquFs
+
 After have added the MP³ folder and its subfolders to your Matlab path, you can launch the software by typing `MP3` in the Matlab Command Window. A graphical interface like the one above appears on your screen.
 
 [[https://github.com/nifm-gin/MP3/blob/master/tools/Pictures/Viewer_Vierge.png]]
